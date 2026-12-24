@@ -1,0 +1,1 @@
+{"installCommand":"unzip -q -o AquaFlow_Firebase_Source.zip && cd aquaflow && npm ci","buildCommand":"cd aquaflow && npm run build","outputDirectory":"aquaflow/dist","framework":null,"rewrites":[{"source":"/admin","destination":"/index.html"}]}
